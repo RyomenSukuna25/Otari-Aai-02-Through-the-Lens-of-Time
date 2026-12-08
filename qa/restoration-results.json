@@ -1,0 +1,88 @@
+{
+  "1920": {
+    "overflow": false,
+    "plate_count": 24,
+    "keyboard": true,
+    "reduced_motion_toggle": true,
+    "missing_images": [],
+    "errors": []
+  },
+  "1440": {
+    "overflow": false,
+    "plate_count": 24,
+    "keyboard": true,
+    "reduced_motion_toggle": true,
+    "missing_images": [],
+    "errors": [],
+    "normal_motion": {
+      "intro_visible": true,
+      "automatic_reconstruction": true,
+      "replay_pause": true,
+      "keyboard_scrub": true,
+      "errors": []
+    }
+  },
+  "1280": {
+    "overflow": false,
+    "plate_count": 24,
+    "keyboard": true,
+    "reduced_motion_toggle": true,
+    "missing_images": [],
+    "errors": []
+  },
+  "1024": {
+    "overflow": false,
+    "plate_count": 24,
+    "keyboard": true,
+    "reduced_motion_toggle": true,
+    "missing_images": [],
+    "errors": []
+  },
+  "768": {
+    "overflow": false,
+    "plate_count": 24,
+    "keyboard": true,
+    "reduced_motion_toggle": true,
+    "missing_images": [],
+    "errors": []
+  },
+  "430": {
+    "overflow": false,
+    "plate_count": 12,
+    "keyboard": true,
+    "reduced_motion_toggle": true,
+    "missing_images": [],
+    "errors": []
+  },
+  "390": {
+    "overflow": false,
+    "plate_count": 12,
+    "keyboard": true,
+    "reduced_motion_toggle": true,
+    "missing_images": [],
+    "errors": [],
+    "normal_motion": {
+      "intro_visible": true,
+      "automatic_reconstruction": true,
+      "replay_pause": true,
+      "keyboard_scrub": true,
+      "errors": []
+    }
+  },
+  "360": {
+    "overflow": false,
+    "plate_count": 12,
+    "keyboard": true,
+    "reduced_motion_toggle": true,
+    "missing_images": [],
+    "errors": []
+  },
+  "320": {
+    "overflow": false,
+    "plate_count": 12,
+    "keyboard": true,
+    "reduced_motion_toggle": true,
+    "missing_images": [],
+    "errors": []
+  }
+}

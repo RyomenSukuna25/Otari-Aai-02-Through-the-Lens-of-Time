@@ -1,0 +1,27 @@
+{
+  "1440": {
+    "render_mode": "set_content",
+    "gallery": true,
+    "filmstrip_next": true,
+    "mobile_menu": false,
+    "touch_drag": false,
+    "errors": []
+  },
+  "768": {
+    "render_mode": "set_content",
+    "gallery": true,
+    "filmstrip_next": true,
+    "mobile_menu": false,
+    "touch_drag": false,
+    "errors": []
+  },
+  "390": {
+    "render_mode": "set_content",
+    "gallery": true,
+    "filmstrip_next": true,
+    "mobile_menu": true,
+    "touch_drag": true,
+    "errors": []
+  },
+  "source_file": "Local navigation blocked or unavailable: Error"
+}

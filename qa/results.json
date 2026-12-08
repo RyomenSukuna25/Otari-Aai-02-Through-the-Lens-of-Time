@@ -1,0 +1,53 @@
+{
+  "desktop": {
+    "opening": "played",
+    "scroll_scenes": "checked",
+    "gallery": "passed",
+    "errors": []
+  },
+  "1920": {
+    "overflow": false,
+    "missing_images": 0,
+    "errors": []
+  },
+  "1440": {
+    "overflow": false,
+    "missing_images": 0,
+    "errors": []
+  },
+  "1280": {
+    "overflow": false,
+    "missing_images": 0,
+    "errors": []
+  },
+  "1024": {
+    "overflow": false,
+    "missing_images": 0,
+    "errors": []
+  },
+  "768": {
+    "overflow": false,
+    "missing_images": 0,
+    "errors": []
+  },
+  "430": {
+    "overflow": false,
+    "missing_images": 0,
+    "errors": []
+  },
+  "390": {
+    "overflow": false,
+    "missing_images": 0,
+    "errors": []
+  },
+  "360": {
+    "overflow": false,
+    "missing_images": 0,
+    "errors": []
+  },
+  "320": {
+    "overflow": false,
+    "missing_images": 0,
+    "errors": []
+  }
+}
